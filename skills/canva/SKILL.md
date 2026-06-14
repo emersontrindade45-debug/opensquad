@@ -19,6 +19,7 @@ mcp:
   transport: http
   url: "https://mcp.canva.com/mcp"
 categories: [design, ui, assets, automation]
+useful_for: [content-design, instagram-carousel, linkedin-post, social-media-content, visual-content, brand-guidelines, presentations]
 ---
 
 # Canva Connect

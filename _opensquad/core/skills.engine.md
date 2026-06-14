@@ -319,7 +319,7 @@ When the Architect reaches Phase 3.5 during squad creation:
 
 1. **List already-installed skills**:
    Read all subdirectories in `skills/` and parse each SKILL.md frontmatter
-   to get name, description, type, and categories.
+   to get name, description, type, categories, and useful_for (if present).
 
 2. **Fetch the catalog index**:
    Fetch the catalog README from GitHub to see all available skills:
@@ -335,11 +335,13 @@ When the Architect reaches Phase 3.5 during squad creation:
    - What output formats does it produce?
    - What automations would speed up the workflow?
 
-4. **Match skill categories against squad needs**:
-   - Research/data squads → check for: scraping, data, analytics skills
-   - Content squads → check for: design, social-media skills
-   - Communication squads → check for: messaging, notification skills
-   - Automation squads → check for: automation, integration skills
+4. **Match skill categories and useful_for against squad needs**:
+   - Research/data squads → check for skills with categories: scraping, data, analytics
+   - Content squads → check for skills with categories: design, social-media
+   - Content squads with visual formats (Instagram, LinkedIn, presentations) → also check skills with `useful_for` containing any of: `instagram-carousel`, `linkedin-post`, `social-media-content`, `visual-content`
+   - Communication squads → check for skills with categories: messaging, notification
+   - Automation squads → check for skills with categories: automation, integration
+   - **`useful_for` is a secondary match signal** — use it to refine suggestions when `categories` alone is too broad. Any skill whose `useful_for` tags match the squad's target platforms or output formats should be included in recommendations.
 
 5. **Only suggest skills when native skills are insufficient**:
    `web_search` and `web_fetch` cover basic web research and data fetching.
