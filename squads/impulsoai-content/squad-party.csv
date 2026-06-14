@@ -1,0 +1,7 @@
+id,name,title,icon,gender,execution,path
+roberto-radar,Roberto Radar,Pesquisador de Tendências,🔍,male,subagent,./agents/roberto-radar.agent.md
+carlos-carrossel,Carlos Carrossel,Criador de Carrosseis Instagram,✍️,male,inline,./agents/carlos-carrossel.agent.md
+luna-linkedin,Luna LinkedIn,Criadora de Posts LinkedIn,💼,female,inline,./agents/luna-linkedin.agent.md
+yuri-youtube,Yuri YouTube,Roteirista de Shorts,🎬,male,inline,./agents/yuri-youtube.agent.md
+diana-design,Diana Design,Designer Visual,🎨,female,inline,./agents/diana-design.agent.md
+vera-veredito,Vera Veredito,Revisora de Qualidade,🧐,female,inline,./agents/vera-veredito.agent.md

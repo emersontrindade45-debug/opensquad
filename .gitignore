@@ -2,6 +2,10 @@ node_modules/
 .env
 *.log
 squads/*/
+!squads/impulsoai-content/
+squads/impulsoai-content/output/
+squads/impulsoai-content/_build/
+squads/impulsoai-content/_investigations/
 _opensquad/_memory/company.md
 _opensquad/_memory/preferences.md
 _opensquad/_browser_profile/
